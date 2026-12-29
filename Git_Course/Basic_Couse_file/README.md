@@ -1,5 +1,6 @@
 # Git End-to-End Course (for New Developers)
 
+
 Duration: about 5 days, 2 to 3 hours per day. Each module has concepts, commands and hands-on exercises.
 
 ## Roadmap
